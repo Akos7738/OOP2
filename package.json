@@ -1,0 +1,27 @@
+{
+  "name": "oop2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx tsc && node ./dist/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Akos7738/OOP2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Akos7738/OOP2/issues"
+  },
+  "homepage": "https://github.com/Akos7738/OOP2#readme",
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "@types/typescript": "^0.4.29",
+    "typescript": "^5.9.2"
+  }
+}
